@@ -1,3 +1,3 @@
-Currently the app has functionality to authenticate users and manage spots/reviews. My future plans are to add a bookings feature which is already integrated in the backend.
+Currently the app has functionality to authenticate users and manage spots(read, write, delete, edit)/reviews(read, write, delete). My future plans are to add a bookings feature which is already integrated in the backend.
 
 The site is currently live here: https://aa-api-project.onrender.com/. You can also clone the repo and run locally, npm dependencies need to be installed in both the frontend and backend before running the npm start script. The db will also need to be migrated and seeded using npx dotenv sequelize db:migrate and npx dotenv sequelize db:seed:all
