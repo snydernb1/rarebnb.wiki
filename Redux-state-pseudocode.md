@@ -1,3 +1,4 @@
+```javascript
 store = {
   session: {},
     allSpots: {
@@ -45,7 +46,6 @@ store = {
           spotData,
         },
       },
-      optionalOrderedList: [],
     },
     spot: {
       [bookingId]: {
@@ -55,3 +55,4 @@ store = {
     },
   },
 };
+ ```
